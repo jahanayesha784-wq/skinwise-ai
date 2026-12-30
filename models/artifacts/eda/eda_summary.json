@@ -1,0 +1,13 @@
+{
+  "total_raw_products": 161,
+  "total_brands": 9,
+  "total_ingredients_kb": 19,
+  "total_concern_mappings": 13,
+  "price_min_pkr": 0.0,
+  "price_median_pkr": 1344.0,
+  "price_mean_pkr": 1412.92,
+  "price_max_pkr": 3654.0,
+  "price_outlier_count_iqr": 7,
+  "duplicate_urls": 0,
+  "flagged_non_facial_or_bundle_count": 6
+}

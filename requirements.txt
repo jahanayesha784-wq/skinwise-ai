@@ -1,0 +1,38 @@
+# SkinWise AI — Core Dependencies (Python 3.11.9)
+# Computer Vision deep learning packages (PyTorch CPU / torchvision) will be
+# installed separately in Phase 6 via requirements-cv.txt to keep setup modular.
+
+# Data Science & Numerical Computing
+numpy>=1.26.0,<2.1.0
+pandas>=2.2.0,<2.4.0
+scikit-learn>=1.4.0,<1.7.0
+joblib>=1.3.0,<1.6.0
+
+# Visualization & Notebooks
+matplotlib>=3.8.0,<3.11.0
+seaborn>=0.13.0,<0.14.0
+plotly>=5.20.0,<6.2.0
+jupyter>=1.0.0,<2.0.0
+ipykernel>=6.29.0,<7.0.0
+
+# Image Processing & Validation
+pillow>=10.2.0,<12.0.0
+opencv-python-headless>=4.9.0,<4.12.0
+
+# Research & Data Collection Helpers (ethical, permitted scraping/parsing)
+requests>=2.31.0,<3.0.0
+beautifulsoup4>=4.12.0,<5.0.0
+
+# Database, Security & Configuration
+SQLAlchemy>=2.0.28,<2.1.0
+bcrypt>=4.1.2,<5.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Frontend Application
+streamlit>=1.35.0,<1.46.0
+
+# Testing
+pytest>=8.0.0,<9.0.0
+
+# Computer Vision CPU dependencies (ensures Streamlit Cloud installs CPU PyTorch)
+-r requirements-cv.txt

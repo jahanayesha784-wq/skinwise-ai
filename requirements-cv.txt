@@ -1,0 +1,5 @@
+# SkinWise AI — Computer Vision Deep Learning Dependencies (CPU-only for Windows/Linux)
+# Installs lightweight CPU builds of PyTorch and TorchVision (~180 MB instead of 2.5 GB CUDA).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0,<2.7.0
+torchvision>=0.17.0,<0.22.0

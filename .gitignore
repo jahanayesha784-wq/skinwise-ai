@@ -1,0 +1,50 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Local databases (avoid committing user/session data)
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Uploaded or temporary user facial images (privacy protection)
+uploads/
+temp_images/
+assets/uploads/
+*.tmp
+
+# Large model weights (allow lightweight 8.7 MB MobileNetV2 acne_observer.pt for deployment)
+models/computer_vision/*.pth
+models/computer_vision/*.h5
+models/computer_vision/*.keras
+
+# Logs
+logs/
+*.log
+
+# Third-party CV datasets (downloaded locally via script/notebook)
+data/raw/acne04/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

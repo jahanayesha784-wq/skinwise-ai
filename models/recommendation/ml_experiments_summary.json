@@ -1,0 +1,18 @@
+{
+  "n_products": 145,
+  "knn_metrics": {
+    "tfidf_knn_vs_cosine_exact_top5_rate": 1.0,
+    "tfidf_knn_same_category_p5": 0.6166,
+    "struct_knn_same_category_p5": 0.5503,
+    "mean_top5_overlap_tfidf_vs_struct": 0.3476
+  },
+  "kmeans_best_k": 4,
+  "kmeans_best_silhouette": 0.0678,
+  "price_regression_cv5": {
+    "mae_pkr": 298.76,
+    "mse": 210722.05,
+    "rmse_pkr": 459.04,
+    "r2": 0.2736
+  },
+  "logistic_regression_status": "Not trained \u2014 zero genuine human-reviewed suitability labels exist in Dataset D; rule-based safety + TF-IDF cosine similarity used instead to avoid fabricated supervision."
+}

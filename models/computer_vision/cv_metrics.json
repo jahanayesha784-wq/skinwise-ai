@@ -1,0 +1,40 @@
+{
+  "dataset": "ManuelHettich/acne04 (deduplicated 3-class non-diagnostic observation)",
+  "total_clean_images": 389,
+  "split_sizes": {
+    "train": 257,
+    "val": 66,
+    "test": 66
+  },
+  "selected_arch": "mobilenet_v2",
+  "comparison": [
+    {
+      "arch": "mobilenet_v2",
+      "train_time_sec": 139.5,
+      "best_val_macro_f1": 0.6668,
+      "test_accuracy": 0.5909,
+      "test_macro_precision": 0.6089,
+      "test_macro_recall": 0.5706,
+      "test_macro_f1": 0.5779,
+      "test_weighted_f1": 0.6068,
+      "test_roc_auc_ovr": 0.8455
+    },
+    {
+      "arch": "resnet18",
+      "train_time_sec": 221.4,
+      "best_val_macro_f1": 0.6263,
+      "test_accuracy": 0.7273,
+      "test_macro_precision": 0.6983,
+      "test_macro_recall": 0.7049,
+      "test_macro_f1": 0.692,
+      "test_weighted_f1": 0.7334,
+      "test_roc_auc_ovr": 0.8623
+    }
+  ],
+  "selected_ece": 0.1471,
+  "limitations": [
+    "Trained on 389 deduplicated clinical facial crops from ACNE04 (predominantly East Asian subjects).",
+    "Supports only visible acne-like blemish presence; does not detect skin type, pigmentation, dehydration, or medical conditions.",
+    "Everyday smartphone lighting and skin-tone variation can introduce uncertainty; user confirmation is mandatory."
+  ]
+}

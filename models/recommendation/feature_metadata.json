@@ -1,0 +1,36 @@
+{
+  "n_products": 145,
+  "tfidf_shape": [
+    145,
+    1200
+  ],
+  "structured_shape": [
+    145,
+    58
+  ],
+  "combined_shape": [
+    145,
+    1258
+  ],
+  "ingredient_classes": [
+    "Allantoin",
+    "Alpha Arbutin",
+    "Azelaic Acid",
+    "Broad-Spectrum UV Filters",
+    "Centella Asiatica",
+    "Ceramides",
+    "Glycerin",
+    "Glycolic Acid",
+    "Hyaluronic Acid",
+    "Kojic Acid",
+    "Niacinamide",
+    "Panthenol",
+    "Retinoids",
+    "Salicylic Acid",
+    "Squalane",
+    "Tranexamic Acid",
+    "Vitamin C",
+    "Zinc PCA"
+  ],
+  "structured_feature_count": 58
+}

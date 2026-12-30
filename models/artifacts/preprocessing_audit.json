@@ -1,0 +1,88 @@
+{
+  "initial_raw_rows": 161,
+  "duplicates_removed": 0,
+  "excluded_invalid_or_non_facial_rows": 16,
+  "final_cleaned_rows": 145,
+  "excluded_details": [
+    {
+      "product_id": "PRD-0010",
+      "product_name": "Lip Pigmentation Treatment",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0014",
+      "product_name": "Pink Lip Pigmentation Treatment",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0022",
+      "product_name": "Hands & Feet Repair Brightening Cream",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0027",
+      "product_name": "Pink Glow Facial Toner for Oily & Acne Prone Skin",
+      "reason": "invalid_or_zero_price"
+    },
+    {
+      "product_id": "PRD-0032",
+      "product_name": "Lip Glaze (Caramel Biscoff)",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0033",
+      "product_name": "Lip Glaze (Mango Gelato)",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0034",
+      "product_name": "Lip Glaze (Lychee Sparkle)",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0035",
+      "product_name": "Lip Glaze (Berry Plump)",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0039",
+      "product_name": "Skin Barrier Essentials",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0047",
+      "product_name": "Dermive Urea",
+      "reason": "non_facial_description"
+    },
+    {
+      "product_id": "PRD-0084",
+      "product_name": "Lip Treatment Balm",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0096",
+      "product_name": "Dark Lips Treatment Balm",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0097",
+      "product_name": "Lip Protection Balm SPF 30+ PA++++",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0099",
+      "product_name": "The Unscrub Lip Scrub with Glycolic Acid",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0124",
+      "product_name": "Natural Lip Scrub",
+      "reason": "non_facial_or_bundle_title"
+    },
+    {
+      "product_id": "PRD-0129",
+      "product_name": "Lavender Pillow Mist",
+      "reason": "non_facial_or_bundle_title"
+    }
+  ]
+}

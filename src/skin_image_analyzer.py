@@ -1,8 +1,8 @@
 """Computer Vision inference module for SkinWise AI.
 
 Loads the trained PyTorch checkpoint (`models/computer_vision/acne_observer.pt`)
-and produces non-diagnostic visible blemish observations with uncertainty cues
-and explicit medical/scope limitations.
+lazily on CPU and produces non-diagnostic visible blemish observations with
+uncertainty cues and explicit medical/scope limitations.
 """
 
 from __future__ import annotations
@@ -12,15 +12,6 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-import torch
-import torch.nn as nn
-from torchvision import models
-
-# Prevent Streamlit's file watcher from crashing on torch.classes.__path__._path inspection
-try:
-    torch.classes.__path__ = []
-except Exception:
-    pass
 
 from config.settings import CV_MODELS_DIR
 from src.image_preprocessing import DEFAULT_IMAGE_SIZE, preprocess_rgb_to_numpy
@@ -57,8 +48,22 @@ class SkinImageAnalysisResult:
     error_message: str = ""
 
 
-def _build_inference_backbone(arch: str, num_classes: int) -> nn.Module:
+def _import_torch_and_models():
+    """Import PyTorch/TorchVision lazily and neutralize Streamlit's torch.classes watcher hook."""
+    import torch
+    import torch.nn as nn
+    from torchvision import models
+
+    try:
+        torch.classes.__path__ = []
+    except Exception:
+        pass
+    return torch, nn, models
+
+
+def _build_inference_backbone(arch: str, num_classes: int) -> Any:
     """Construct the exact classifier architecture without re-downloading ImageNet weights."""
+    _, nn, models = _import_torch_and_models()
     if arch == "mobilenet_v2":
         model = models.mobilenet_v2(weights=None)
         in_features = model.classifier[1].in_features
@@ -76,7 +81,7 @@ class SkinImageAnalyzer:
 
     def __init__(self, checkpoint_path: Path | None = None) -> None:
         self.checkpoint_path: Path = checkpoint_path or DEFAULT_CHECKPOINT_PATH
-        self.model: nn.Module | None = None
+        self.model: Any = None
         self.class_names: list[str] = []
         self.arch: str = ""
         self.image_size: int = DEFAULT_IMAGE_SIZE
@@ -88,6 +93,7 @@ class SkinImageAnalyzer:
                 f"Trained CV model artifact not found at {self.checkpoint_path}. "
                 "Please run notebooks/06_computer_vision_experiments.ipynb first."
             )
+        torch, _, _ = _import_torch_and_models()
         ckpt: dict[str, Any] = torch.load(self.checkpoint_path, map_location="cpu", weights_only=False)
         self.arch = str(ckpt["arch"])
         self.class_names = list(ckpt["class_names"])
@@ -104,6 +110,7 @@ class SkinImageAnalyzer:
     ) -> SkinImageAnalysisResult:
         """Run CPU inference on a validated RGB facial image array."""
         try:
+            torch, _, _ = _import_torch_and_models()
             if self.model is None:
                 self.load()
             assert self.model is not None

@@ -1,0 +1,10 @@
+# SkinWise AI — Local Development, Notebook & Testing Dependencies
+-r requirements.txt
+
+matplotlib>=3.8.0,<3.11.0
+seaborn>=0.13.0,<0.14.0
+jupyter>=1.0.0,<2.0.0
+ipykernel>=6.29.0,<7.0.0
+requests>=2.31.0,<3.0.0
+beautifulsoup4>=4.12.0,<5.0.0
+pytest>=8.0.0,<9.0.0
